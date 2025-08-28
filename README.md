@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**duarda-irt/duarda-irt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aprendiz de Python | Explorando o mundo da programação
 
-Here are some ideas to get you started:
+Dando os primeiros passos com lógica, projetos e desafios
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Atualmente estudando: Python, Git/GitHub e boas práticas de código
+ 
+ Objetivo: transformar curiosidade em código útil
+
+
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc2o5bm1nbDR1M3BkdG1sdG9ydzlkY2wydmNib2kzcndrZ3c0c3FxNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/heIX5HfWgEYlW/giphy.gif" width="400" />
+
+
+
